@@ -1,5 +1,8 @@
 # Mandate 🛡️
 
+
+> **Live Demo:** https://mandate-truemarkets.netlify.app · **Demo Video:** https://youtu.be/R4rfYzHtFNs · **Solana Mainnet Proof:** https://solscan.io/tx/585tzh1vBvj5iH2VLPW8XY7Y1coDsz7bQTHL9W967c9AyJnQU7FhZqhUJALU6bf6VYDZJ1dAodLK9Mrayoe4JgvB
+
 **Autonomous AI trading agents for tokenized U.S. stocks and crypto — locked inside your cryptographic guardrails.**
 
 *Built natively on True Markets Gateway's 2-of-2 Turnkey P-256 non-custodial signing architecture.*

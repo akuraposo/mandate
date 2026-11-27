@@ -19,9 +19,9 @@
 `Give an AI agent a wallet. Keep the cryptographic leash. Mandate pairs autonomous natural-language portfolio strategies across 2,297+ tokenized stocks and crypto with True Markets Gateway's 2-of-2 Turnkey P-256 signing to mathematically block rogue AI attacks and enforce human co-signing.`
 
 ### Submission Links
-- **Live Application URL:** `https://mandate-truemarkets.vercel.app` *(or custom domain)*
+- **Live Application URL:** `https://mandate-truemarkets.netlify.app` *(or custom domain)*
 - **Public GitHub Repository:** `https://github.com/akuraposo/mandate`
-- **Demo Video (<= 3 min):** `https://youtu.be/your-demo-video-id` *(Runtime: 2:25)*
+- **Demo Video (<= 3 min):** `https://youtu.be/R4rfYzHtFNs` *(Runtime: 2:25)*
 
 ---
 
@@ -142,7 +142,7 @@ While **4 of 6 existing hackathon submissions** built nearly identical savings j
 ## 8. Verification & Instructions for Judges
 
 ### Path A: Zero-Login Interactive Preview Mode (Recommended — 10 Seconds)
-1. Open the Live Demo URL: `https://mandate-truemarkets.vercel.app`.
+1. Open the Live Demo URL: `https://mandate-truemarkets.netlify.app`.
 2. Notice the live catalog badge: `2,297+ Live Assets` (fetched directly from True Markets Gateway).
 3. Click the 3 signature demo scenario pills in the center column:
    - Click **`[🔴 Simulate Rogue AI Attack]`** → Watch the policy firewall intercept the attack, displaying `0x00` signature stamp and `$0.00` funds moved.
