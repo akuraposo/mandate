@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env*.local
+signer-key.json
+*-key.json
+*.pem
+.vercel
+npm-debug.log*
+*.tsbuildinfo

@@ -1,0 +1,14 @@
+{
+  "status": "verified_live",
+  "orderId": "8bd492f7-2e62-4925-834f-b871cca26125",
+  "txHash": "585tzh1vBvj5iH2VLPW8XY7Y1coDsz7bQTHL9W967c9AyJnQU7FhZqhUJALU6bf6VYDZJ1dAodLK9Mrayoe4JgvB",
+  "solscanUrl": "https://solscan.io/tx/585tzh1vBvj5iH2VLPW8XY7Y1coDsz7bQTHL9W967c9AyJnQU7FhZqhUJALU6bf6VYDZJ1dAodLK9Mrayoe4JgvB",
+  "assetSymbol": "SOL",
+  "amountUsd": 2,
+  "filledQty": "0.0273131",
+  "network": "solana",
+  "timestamp": "2026-11-27T12:00:04.713Z",
+  "signerPublicKeyHex": "0417179375041a9a2e5e33ee9dc872339a0cec1abc67732b0cd1cb9039c71a35db0b695fead54d7c9089423afc84c2fb035ff8b84253d99fda7cae8e95b2e2b99e",
+  "stampHeaderSample": "eyJwdWJsaWNLZXkiOiIwMjE3MTc5Mzc1MDQxYTlhMmU1ZTMzZWU5ZGM4NzIzMzlhMGNlYzFhYmM2NzczMmIwY2QxY2I5MDM5YzcxYTM1ZGIiLCJzaWduYXR1cmUiOiIzMDQ2MDIyMTAwZTNhODc5YWI5NTQ2NmIzYmRkODNjYjNkZDRhOTUzZTA4YjkzNTY2NGJiODA5ZmQ0NDUwZGY1M2RiZDgzYzlhMDAyMjEwMDk3ZDBjMjhhOGUwOGJhYjMyZDk1NDgyNzVjZTAzMGJmMDM5Zjc2ZmZiMjRlNmJlNmE2NDY2ZTkzN2ZkOWFkM2EiLCJzY2hlbWUiOiJTSUdOQVRVUkVfU0NIRU1FX1RLX0FQSV9QMjU2In0",
+  "notes": "Verified live Solana mainnet trade executed via True Markets Gateway ($2 USDC -> SOL) and cross-checked in organization transactions feed."
+}
